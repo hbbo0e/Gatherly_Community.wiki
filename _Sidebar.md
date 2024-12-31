@@ -23,6 +23,7 @@
 - [1주차 스프린트 계획](https://github.com/hbbo0e/Gatherly_Community/wiki/week1Plan)
 </div>
 </details>
+
 ## 주간 회고
 * [1주차 회고]
 
