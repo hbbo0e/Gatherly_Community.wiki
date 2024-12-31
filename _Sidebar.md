@@ -1,6 +1,18 @@
-### Category 1
-* [document1](https://github.com/hbbo0e/Gatherly_Community/wiki/Document-1)
-* Manual 1
+# Gatherly_Community
+## 프로젝트 소개
+* [사용 설명서]
+* [기술 스택]
+* [설치 가이드]
 
-### Cartegory 2
-* document 2
+## 개발 기록
+* [API 스펙]
+* [ER 다이어그램]
+* [환경변수]
+
+## 개발 블로그
+* [1주차 게시]
+* [2주차 게시]
+
+## 주간 회고
+* [1주차 회고]
+* [2주차 회고]
