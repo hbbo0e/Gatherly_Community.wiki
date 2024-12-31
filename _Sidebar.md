@@ -5,8 +5,10 @@
 * [설치 가이드]
 
 ## 개발 기록
+* [USECASE](https://github/hbbo0e/Gatherly_Community/USECASE)
 * [API 스펙](https://github/hbbo0e/Gatherly_Community/API)
-* [ER 다이어그램]
+* [기능 요구사항](https://github/hbbo0e/Gatherly_Community/FunctionalRequirements)
+* [ER 다이어그램](https://github/hbbo0e/Gatherly_Community/ERD)
 * [환경변수]
 
 ## 개발 블로그
