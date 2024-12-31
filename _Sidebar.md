@@ -5,7 +5,7 @@
 * [설치 가이드]
 
 ## 개발 기록
-* [API 스펙]
+* [API 스펙](https://github/hbbo0e/Gatherly_Community/API)
 * [ER 다이어그램]
 * [환경변수]
 
