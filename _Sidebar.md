@@ -19,8 +19,8 @@
 <details>
 <summary>1주차 스프린트</summary>
 <div markdown="1">
-* [1주차 데일리 스크럼]
-* [1주차 스프린트 계획]
+* [1주차 데일리 스크럼](https://github/hbbo0e/Gatherly_Community/week1Daily)</br>
+* [1주차 스프린트 계획](https://github/hbbo0e/Gatherly_Community/week1Plan)</br>
 </div>
 </details>
 
