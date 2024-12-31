@@ -5,10 +5,10 @@
 * [설치 가이드]
 
 ## 개발 기록
-* [USECASE](https://github.com/hbbo0e/Gatherly_Community/USECASE)
-* [API 스펙](https://github.com/hbbo0e/Gatherly_Community/API)
-* [기능 요구사항](https://github.com/hbbo0e/Gatherly_Community/FunctionalRequirements)
-* [ER 다이어그램](https://github.com/hbbo0e/Gatherly_Community/ERD)
+* [USECASE](https://github.com/hbbo0e/Gatherly_Community/wiki/USECASE)
+* [API 스펙](https://github.com/hbbo0e/Gatherly_Community/wiki/API)
+* [기능 요구사항](https://github.com/hbbo0e/Gatherly_Community/wiki/FunctionalRequirements)
+* [ER 다이어그램](https://github.com/hbbo0e/Gatherly_Community/wiki/ERD)
 * [환경변수]
 
 ## 개발 블로그
@@ -17,8 +17,8 @@
 
 ## 주간 스프린트
 ### 1주차 스프린트
-- [1주차 데일리스크럼](https://github.com/hbbo0e/Gatherly_Community/week1Daily)
-- [1주차 스프린트 계획](https://github.com/hbbo0e/Gatherly_Community/week1Plan)
+- [1주차 데일리스크럼](https://github.com/hbbo0e/Gatherly_Community/wiki/week1Daily)
+- [1주차 스프린트 계획](https://github.com/hbbo0e/Gatherly_Community/wiki/week1Plan)
 
 ## 주간 회고
 * [1주차 회고]
