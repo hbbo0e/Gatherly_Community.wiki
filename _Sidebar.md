@@ -17,9 +17,10 @@
 
 ## 주간 스프린트
 <details>
-<summary>토글 접기/펼치기</summary>
+<summary>1주차 스프린트</summary>
 <div markdown="1">
-* [안녕]
+* [1주차 데일리 스크럼]
+* [1주차 스프린트 계획]
 </div>
 </details>
 
