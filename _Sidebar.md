@@ -9,6 +9,7 @@
 * [API 스펙](https://github.com/hbbo0e/Gatherly_Community/wiki/API)
 * [기능 요구사항](https://github.com/hbbo0e/Gatherly_Community/wiki/FunctionalRequirements)
 * [ER 다이어그램](https://github.com/hbbo0e/Gatherly_Community/wiki/ERD)
+* [gitConvention](https://github.com/hbbo0e/Gatherly_Community/wiki/gitConvention)
 * [환경변수]
 
 ## 개발 블로그
